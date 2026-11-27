@@ -37,13 +37,13 @@ Puerta XOR:
 
 Ejemplo OCR Números:
 
-¿Por qué es necesario transformar las imágenes de 28x28 píxeles en vectores de tamaño 784 antes de entrenar la red neuronal (X_train.reshape((60000, 28 * 28)))? Explica qué representa cada valor del vector resultante.
-n el código se normalizan los datos dividiendo por 255 (X_train = X_train.astype('float32') / 255). ¿Qué efecto tiene esta normalización sobre el entrenamiento de la red y por qué es importante?
-Se define una capa de salida con activation='softmax'. ¿Qué hace esta función de activación y cómo permite al modelo clasificar una imagen entre las 10 posibles clases (dígitos 0–9)?
-La función de pérdida usada es 'categorical_crossentropy'. ¿Por qué se utiliza esta función en lugar de otras como 'mean_squared_error' y qué representa su valor durante el entrenamiento?
-El modelo se guarda y luego se vuelve a cargar desde disco (network.save_weights("network_weights.h5")). ¿Qué ventajas tiene este proceso de guardado y carga de pesos? ¿En qué situaciones prácticas resulta útil?
-¿Por qué es necesario transformar las imágenes de 28x28 píxeles en vectores de tamaño 784 antes de entrenar la red neuronal (X_train.reshape((60000, 28 * 28)))? Explica qué representa cada valor del vector resultante.
-n el código se normalizan los datos dividiendo por 255 (X_train = X_train.astype('float32') / 255). ¿Qué efecto tiene esta normalización sobre el entrenamiento de la red y por qué es importante?
-Se define una capa de salida con activation='softmax'. ¿Qué hace esta función de activación y cómo permite al modelo clasificar una imagen entre las 10 posibles clases (dígitos 0–9)?
-La función de pérdida usada es 'categorical_crossentropy'. ¿Por qué se utiliza esta función en lugar de otras como 'mean_squared_error' y qué representa su valor durante el entrenamiento?
-El modelo se guarda y luego se vuelve a cargar desde disco (network.save_weights("network_weights.h5")). ¿Qué ventajas tiene este proceso de guardado y carga de pesos? ¿En qué situaciones prácticas resulta útil?
+¿Por qué es necesario transformar las imágenes de 28x28 píxeles en vectores de tamaño 784 antes de entrenar la red neuronal (X_train.reshape((60000, 28 * 28)))? Explica qué representa cada valor del vector resultante.  
+n el código se normalizan los datos dividiendo por 255 (X_train = X_train.astype('float32') / 255). ¿Qué efecto tiene esta normalización sobre el entrenamiento de la red y por qué es importante?  
+Se define una capa de salida con activation='softmax'. ¿Qué hace esta función de activación y cómo permite al modelo clasificar una imagen entre las 10 posibles clases (dígitos 0–9)?  
+La función de pérdida usada es 'categorical_crossentropy'. ¿Por qué se utiliza esta función en lugar de otras como 'mean_squared_error' y qué representa su valor durante el entrenamiento?  
+El modelo se guarda y luego se vuelve a cargar desde disco (network.save_weights("network_weights.h5")). ¿Qué ventajas tiene este proceso de guardado y carga de pesos? ¿En qué situaciones prácticas resulta útil?  
+¿Por qué es necesario transformar las imágenes de 28x28 píxeles en vectores de tamaño 784 antes de entrenar la red neuronal (X_train.reshape((60000, 28 * 28)))? Explica qué representa cada valor del vector resultante.  
+n el código se normalizan los datos dividiendo por 255 (X_train = X_train.astype('float32') / 255). ¿Qué efecto tiene esta normalización sobre el entrenamiento de la red y por qué es importante?  
+Se define una capa de salida con activation='softmax'. ¿Qué hace esta función de activación y cómo permite al modelo clasificar una imagen entre las 10 posibles clases (dígitos 0–9)?  
+La función de pérdida usada es 'categorical_crossentropy'. ¿Por qué se utiliza esta función en lugar de otras como 'mean_squared_error' y qué representa su valor durante el entrenamiento?  
+El modelo se guarda y luego se vuelve a cargar desde disco (network.save_weights("network_weights.h5")). ¿Qué ventajas tiene este proceso de guardado y carga de pesos? ¿En qué situaciones prácticas resulta útil?  
