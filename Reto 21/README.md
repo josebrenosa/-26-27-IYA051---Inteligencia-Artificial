@@ -1,7 +1,5 @@
 # Reto 21 - Clustering: Jerárquico
 
-[a completar]
-
 Para el ejemplo de clustering jerárquico: 
 
 - Qué información aporta el dendrograma mostrado en la práctica y cómo podrías usarlo para decidir el número óptimo de clusters?
@@ -14,3 +12,4 @@ Para el ejemplo de clustering jerárquico:
 - En el código se establece n_clusters=5. ¿Cómo cambiaría el resultado si en su lugar se dejara que el dendrograma determine automáticamente el número de clusters? 
 - ¿Por qué el clustering jerárquico no requiere especificar al principio el número de clusters como sí ocurre con k-means? ¿Qué ventaja ofrece esto al analista?
 - Imagina que en el futuro se añaden muchos más clientes a la base de datos. ¿Qué limitaciones tendría el clustering jerárquico al escalar a datasets grandes? ¿Qué alternativas podrían usarse?
+
