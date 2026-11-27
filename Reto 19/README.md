@@ -20,4 +20,4 @@ Ejemplo02:
 - ¿Dónde ves más puntos de ruido: cerca de los bordes, en zonas aisladas o repartidos por todo el gráfico?
 
 
-Reto 19 - Ejercicio de repaso: Examen
+
