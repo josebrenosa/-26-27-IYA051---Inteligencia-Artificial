@@ -1,7 +1,5 @@
 # Reto 20 - Clustering: kMeans
 
-[a completar]
-
 Responder estas preguntas para el ejemplo disponible:
 - ¿Qué tipo de aprendizaje automático se utiliza en este ejemplo y por qué?
 - ¿Cuál es el objetivo del algoritmo K-Means aplicado a la base de datos IRIS?
@@ -13,3 +11,5 @@ Responder estas preguntas para el ejemplo disponible:
 - ¿Por qué se utiliza ax.text3D() en el último gráfico y qué información proporciona al observador?
 - ¿Qué significa la instrucción y = np.choose(y, [1, 2, 0]).astype(np.float) y por qué se realiza este reordenamiento?
 - ¿Cómo podrías evaluar de forma cuantitativa la calidad de los clusters obtenidos con K-Means en este ejemplo?
+
+Puedes utilizar otros ejemplos vistos durante el curso, ya sean propios de clustering, o también utilizar los datos utilizados en clasificación y utilizarlos en clustering sin las etiquetas (las salidas).
