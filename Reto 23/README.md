@@ -25,7 +25,7 @@ Descripción: Enfoque de visión por computador con redes neuronales Convolucion
    ¿En qué época se detiene el entrenamiento automáticamente?  
    Justifica por qué la pérdida de validación (`val_loss`) es una mejor métrica que la pérdida de entrenamiento (`loss`) para decidir cuándo detener el proceso.
 
-**4.-**El ejercicio utiliza capas convolucionales para la extracción de características; Modifica la arquitectura original (eliminando todas las capas `Conv2D` y `MaxPooling2D` ) para crear un Perceptrón Multicapa (MLP) simple.  
+4. El ejercicio utiliza capas convolucionales para la extracción de características; Modifica la arquitectura original (eliminando todas las capas `Conv2D` y `MaxPooling2D` ) para crear un Perceptrón Multicapa (MLP) simple.  
 Mantén la estructura de clasificación final (capa `Flatten` seguida por `Dense(100)` y `Dense(10)` ).  
 Vuelve a entrenar el nuevo modelo MLP bajo las mismas condiciones.  
 Compara el rendimiento (precisión final en el conjunto de prueba) del MLP modificado con el rendimiento de la CNN original (0.9892 ).  
@@ -58,20 +58,20 @@ Infiere por qué las CNNs generalmente superan a los MLPs simples en tareas de c
 
 ## Ejercicio 03: Data augmentation
 
-**1.-** El código actual utiliza un rango de rotación (`rotation_range`) de 40 grados y un rango de zoom (`zoom_range`) de 0.2. Estos parámetros definen la "fuerza" de la Aumentación de Datos.  
+1. El código actual utiliza un rango de rotación (`rotation_range`) de 40 grados y un rango de zoom (`zoom_range`) de 0.2. Estos parámetros definen la "fuerza" de la Aumentación de Datos.  
 Modifica el código aumentando drásticamente la intensidad de una de las transformaciones, por ejemplo, cambiando `zoom_range` de 0.2 a 0.8 o `rotation_range` de 40 a 90.  
 Vuelve a entrenar el modelo con la nueva configuración durante las mismas 100 épocas.  
 ¿Cómo afecta esta transformación excesivamente agresiva (un zoom o rotación muy grande) a la precisión final de validación?  
 ¿por qué una transformación muy intensa puede generar imágenes irreconocibles o antinaturales que en realidad perjudican el entrenamiento y la capacidad de la red para aprender características relevantes?
 
-**2.** Cuando se rotan o trasladan las imágenes, se generan píxeles vacíos en los bordes. El parámetro `fill_mode='nearest'` se encarga de rellenar esos espacios.  
+2. Cuando se rotan o trasladan las imágenes, se generan píxeles vacíos en los bordes. El parámetro `fill_mode='nearest'` se encarga de rellenar esos espacios.  
 Modifica el código para cambiar el modo de relleno a `fill_mode='constant'` y utiliza un valor de relleno (`cval`) de 0.  
 Genera y visualiza algunas imágenes aumentadas para observar el efecto (requiere un fragmento de código extra con `datagen.flow(...)` y `plt.imshow`).  
 Al usar `fill_mode='constant'` con `cval=0`, se introducen franjas negras en el borde de las imágenes transformadas.  
 Analiza cómo estas franjas negras constantes podrían afectar a la extracción de características de la primera capa convolucional.  
 Infiere por qué el `fill_mode='nearest'` (que copia el píxel más cercano) es generalmente más efectivo para la mayoría de las tareas de Computer Vision que el relleno con un color constante (negro o blanco).
 
-**3.-**Modifica el código reduciendo la cantidad de épocas de entrenamiento (e.g., de 100 a 30) y aumentando el learning rate del optimizador (por ejemplo, cambiando `lr=1e-4` a `lr=1e-3` en el `optimizers.RMSprop`).  
+3. Modifica el código reduciendo la cantidad de épocas de entrenamiento (e.g., de 100 a 30) y aumentando el learning rate del optimizador (por ejemplo, cambiando `lr=1e-4` a `lr=1e-3` en el `optimizers.RMSprop`).  
 Vuelve a entrenar el modelo.  
 Qué sucede con el modelo cuando intentas entrenar más rápido (mayor learning rate) con menos datos efectivos por época (menor número de épocas) en presencia de Data Augmentation?  
 Analiza la convergencia inicial de la Pérdida de Entrenamiento.  
