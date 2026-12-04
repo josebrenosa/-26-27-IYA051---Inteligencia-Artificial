@@ -34,6 +34,6 @@ Explica qué parámetro es más crítico y por qué.
 
 
 DCA2_Ej02
-1.- En este DCA, las señales “benign”, “danger” y “context” se construyen a partir del rango normal (20–25).
-¿Qué efecto tendría estrechar o ampliar el rango normal (por ejemplo, cambiarlo a 21–24 o 18–27) sobre el potencial de activación y, en consecuencia, sobre la tasa de falsos positivos y falsos negativos?
-2.- El umbral (threshold) determina qué valores de activación se consideran anomalías. Aquí se usa un valor fijo de 0.5.  ¿Qué consecuencias tendría modificar este umbral a valores más altos (por ejemplo, 0.8) o más bajos (por ejemplo, 0.2) en la sensibilidad del sistema?
+1.- En este DCA, las señales “benign”, “danger” y “context” se construyen a partir del rango normal (20–25).  
+¿Qué efecto tendría estrechar o ampliar el rango normal (por ejemplo, cambiarlo a 21–24 o 18–27) sobre el potencial de activación y, en consecuencia, sobre la tasa de falsos positivos y falsos negativos?  
+2.- El umbral (threshold) determina qué valores de activación se consideran anomalías. Aquí se usa un valor fijo de 0.5.  ¿Qué consecuencias tendría modificar este umbral a valores más altos (por ejemplo, 0.8) o más bajos (por ejemplo, 0.2) en la sensibilidad del sistema?  
