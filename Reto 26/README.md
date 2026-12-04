@@ -31,9 +31,3 @@ Relaciona tu respuesta con el comportamiento observado en las primeras generacio
 4. Comportamiento del algoritmo con diferentes parámetros, el usuario puede elegir: número de individuos, número de generaciones, rango de mutación, y límites inferior y superior de búsqueda. DEducir el número de individuos o el rango de búsqueda inicial a la probabilidad de encontrar el número objetivo antes del límite de generaciones?
 Explica qué parámetro es más crítico y por qué.
 5.  la metáfora evolutiva depende de población, entorno, competición ,adaptación. ¿Cómo se refleja esta metáfora en este código, considerando que solo un individuo (el más apto) “lidera” y los demás se mueven alrededor de él en cada generación? Comenta si este modelo representa una “evolución realista” o más bien una búsqueda guiada por explotación intensa.
-
-
-DCA2_Ej02: 
-1. En este DCA, las señales “benign”, “danger” y “context” se construyen a partir del rango normal (20–25).  
-¿Qué efecto tendría estrechar o ampliar el rango normal (por ejemplo, cambiarlo a 21–24 o 18–27) sobre el potencial de activación y, en consecuencia, sobre la tasa de falsos positivos y falsos negativos?  
-2. El umbral (threshold) determina qué valores de activación se consideran anomalías. Aquí se usa un valor fijo de 0.5.  ¿Qué consecuencias tendría modificar este umbral a valores más altos (por ejemplo, 0.8) o más bajos (por ejemplo, 0.2) en la sensibilidad del sistema?  
